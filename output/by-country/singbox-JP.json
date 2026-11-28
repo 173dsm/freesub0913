@@ -6,10 +6,10 @@
     {
       "type": "shadowsocks",
       "tag": "🇯🇵 日本 (Japan) 01 - xiaohe",
-      "server": "149.22.87.204",
-      "server_port": 443,
-      "method": "aes-128-gcm",
-      "password": "shadowsocks"
+      "server": "104.105.136.111",
+      "server_port": 1080,
+      "method": "chacha20-ietf-poly1305",
+      "password": "53dea5063dff45e4961fb9cba5d3f83a"
     },
     {
       "type": "shadowsocks",
@@ -22,23 +22,23 @@
     {
       "type": "shadowsocks",
       "tag": "🇯🇵 日本 (Japan) 03 - xiaohe",
-      "server": "8.216.19.169",
-      "server_port": 5555,
-      "method": "aes-256-gcm",
-      "password": "123456"
+      "server": "149.22.87.240",
+      "server_port": 443,
+      "method": "aes-128-gcm",
+      "password": "shadowsocks"
     },
     {
       "type": "shadowsocks",
       "tag": "🇯🇵 日本 (Japan) 04 - xiaohe",
-      "server": "168.138.205.100",
-      "server_port": 53758,
+      "server": "149.22.87.204",
+      "server_port": 443,
       "method": "aes-128-gcm",
-      "password": "Bwlqh7GcFB"
+      "password": "shadowsocks"
     },
     {
       "type": "shadowsocks",
       "tag": "🇯🇵 日本 (Japan) 05 - xiaohe",
-      "server": "47.74.40.243",
+      "server": "8.216.9.41",
       "server_port": 5555,
       "method": "aes-256-gcm",
       "password": "123456"
@@ -54,10 +54,10 @@
     {
       "type": "shadowsocks",
       "tag": "🇯🇵 日本 (Japan) 07 - xiaohe",
-      "server": "149.22.87.240",
-      "server_port": 443,
-      "method": "aes-128-gcm",
-      "password": "shadowsocks"
+      "server": "47.74.40.243",
+      "server_port": 5555,
+      "method": "aes-256-gcm",
+      "password": "123456"
     },
     {
       "type": "shadowsocks",
@@ -75,24 +75,20 @@
       "password": "u63SxILNwtrQZ7Y1ZrFaZfsA",
       "tls": {
         "enabled": true,
-        "server_name": "8.211.175.236",
+        "server_name": "bing.com",
         "insecure": true
       }
     },
     {
-      "type": "vless",
+      "type": "hysteria2",
       "tag": "🇯🇵 日本 (Japan) 10 - xiaohe",
-      "server": "50.7.159.242",
-      "server_port": 443,
-      "uuid": "8840fac2-5361-4cb6-b887-cd1b95092394",
+      "server": "43.130.234.128",
+      "server_port": 8443,
+      "password": "Yuike2026cat",
       "tls": {
         "enabled": true,
-        "server_name": "jp.reddotcorp.org",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
+        "server_name": "43-130-234-128.sslip.io",
+        "insecure": true
       }
     },
     {
@@ -171,16 +167,12 @@
       }
     },
     {
-      "type": "hysteria2",
+      "type": "shadowsocks",
       "tag": "🇯🇵 日本 (Japan) 14 - xiaohe",
-      "server": "jp.777678.xyz",
-      "server_port": 43812,
-      "password": "nDEKfD96Ue",
-      "tls": {
-        "enabled": true,
-        "server_name": "jp.777678.xyz",
-        "insecure": true
-      }
+      "server": "8.216.8.185",
+      "server_port": 5555,
+      "method": "aes-256-gcm",
+      "password": "123456"
     },
     {
       "type": "selector",
