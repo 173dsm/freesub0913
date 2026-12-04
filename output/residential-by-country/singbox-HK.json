@@ -8,10 +8,10 @@
       "tag": "🇭🇰 中国香港 (Hong Kong) 01 (家宽) - xiaohe",
       "server": "203.198.86.142",
       "server_port": 443,
-      "password": "96c798f6-4645-11ee-b8a1-f23c9164ca5d",
+      "password": "ba64cdc5-c79a-326d-8e63-6903be8183a1",
       "tls": {
         "enabled": true,
-        "server_name": "269c67f1-tpneo0-u10a65-1os43.nw4.hyhuawei.com",
+        "server_name": "f12fc398-tpneo0-tqc4dn-2rrb.nw4.hyhuawei.com",
         "insecure": false
       }
     },
