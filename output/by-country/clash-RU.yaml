@@ -18,20 +18,18 @@ proxies:
   grpc-opts:
     grpc-service-name: 86851c9f1da3ba07
 - name: 🇷🇺 俄罗斯 (Russia) 02 - xiaohe
-  server: api.14887277.xyz
+  server: nd2.efv.me
   port: 443
   udp: true
   type: vless
-  uuid: aaae4a69-4dfa-0001-87e7-c65107bdca05
+  uuid: 5b8b7a66-9e15-473b-8c67-ac3fa7191808
   tls: true
-  servername: bioton-trade.ru
+  servername: nd2.efv.me
   skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /session-ws
-    headers:
-      Host: fade.api.14887277.xyz
+  client-fingerprint: qq
+  network: grpc
+  grpc-opts:
+    grpc-service-name: media.60d44c201fc77d48.SessionGateway
 proxy-groups:
 - name: PROXIES
   type: select
