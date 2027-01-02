@@ -14,14 +14,6 @@
     {
       "type": "shadowsocks",
       "tag": "🇲🇽 墨西哥 (Mexico) 02 - xiaohe",
-      "server": "151.242.20.36",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇲🇽 墨西哥 (Mexico) 03 - xiaohe",
       "server": "151.242.20.27",
       "server_port": 19999,
       "method": "aes-256-gcm",
@@ -29,8 +21,16 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "🇲🇽 墨西哥 (Mexico) 04 - xiaohe",
+      "tag": "🇲🇽 墨西哥 (Mexico) 03 - xiaohe",
       "server": "151.242.20.18",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇲🇽 墨西哥 (Mexico) 04 - xiaohe",
+      "server": "151.242.20.36",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -68,7 +68,7 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
